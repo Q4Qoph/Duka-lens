@@ -95,3 +95,10 @@ Open `http://localhost:8501` in your browser.
 - **System Architecture:** [docs/architecture.md](docs/architecture.md)
 - **Deployment Guide:** [docs/deployment.md](docs/deployment.md)
 - **Agent Specification:** [AGENTS.md](AGENTS.md)
+
+---
+
+## 6. Team & Co-Creators
+
+- **Fredie Obiero** ([@Q4Qoph](https://github.com)) — Co-Creator
+- **Joseph Kiigi Karuga** ([@apenkodersoftware](https://github.com)) — Co-Creator
